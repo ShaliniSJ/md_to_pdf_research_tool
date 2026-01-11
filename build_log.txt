@@ -1,0 +1,4 @@
+make: Entering directory '/home/shalini/academics/New folder/projects/ai_metro/namma-chennai-fe/research'
+mkdir -p build
+pandoc -o build/nama-metro.pdf --bibliography=bibliography.bib --csl=bibliography.csl -s -f markdown --template=template.latex nama-metro.md metadata.yaml
+make: Leaving directory '/home/shalini/academics/New folder/projects/ai_metro/namma-chennai-fe/research'

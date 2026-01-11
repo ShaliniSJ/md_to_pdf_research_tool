@@ -1,0 +1,37 @@
+---
+title: 'Namma Metro: AI-Driven Train Induction Planning & Scheduling'
+author:
+  - name: Dr.A.R Kavitha
+    position: Professor & Head
+    department: Department of Information Technology
+    affiliation: Chennai Institute of Technology
+    location: Chennai, India
+  - name: R S Kierthana
+    position: UG Student
+    department: Department of Information Technology
+    affiliation: Chennai Institute of Technology
+    location: Chennai, India
+  - name: Shalini S
+    position: UG Student
+    department: Department of Information Technology
+    affiliation: Chennai Institute of Technology
+    location: Chennai, India
+  
+keywords:
+  - Metro
+  - Scheduling
+  - AI
+  - Optimization
+  - Chennai
+  - CMRL
+fontfamily: times
+numbersections: yes
+lang: en
+babel-lang: english
+header-includes:
+  - \usepackage{algorithm}
+  - \usepackage{algpseudocode}
+abstract: |
+  Urban metro systems operate on tight schedules where even minor inefficiencies in planning can cascade into service delays, higher maintenance costs, and revenue risks. At present, Chennai Metro Rail Limited (CMRL) relies on manual reconciliation of multiple data sources—fitness certificates, job-card status, branding commitments, mileage balancing, cleaning schedules, and stabling positions—to decide which trainsets should be inducted into revenue service each day. This process is fragmented across spreadsheets, logbooks, and informal communication channels, requiring supervisors to make complex trade-offs under time pressure. As the fleet expands, the existing workflow becomes increasingly opaque, error-prone, and unsustainable. To address this, our project "AI-Driven Train Induction Planning & Scheduling System" introduces an integrated decision-support platform that leverages data integration, rule-based validation, and multi-objective optimization to generate daily induction plans. The system ingests heterogeneous inputs from sources such as IBM Maximo, IoT fitness sensors, branding contracts, and depot stabling layouts, and applies constraint-based scheduling to ensure readiness, safety, and compliance. An optimization engine balances mileage distribution, reduces shunting effort, and maximizes branding exposure while respecting maintenance and cleaning constraints. Unlike the current manual process, the system provides explainable AI outputs—each decision is accompanied by reasoning, conflict alerts, and "what-if" simulation tools for supervisors. A learning component further refines recommendations by analyzing historical outcomes, enabling continuous improvement in forecast accuracy and reliability.
+
+...
